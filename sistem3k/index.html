@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem3K | Demir & Yapı Malzemeleri</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/logo.jpg" alt="Sistem3K Logo">
+        </div>
+        <nav class="menu">
+            <a href="#hero">Ana Sayfa</a>
+            <a href="#about">Hakkımızda</a>
+            <a href="#projects">Projeler</a>
+            <a href="#contact">İletişim</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Güçlü Yapılar<br>Sağlam Çözümler</h1>
+            <p>Demir ve yapı malzemelerinde güvenilir çözümler.</p>
+            <a href="#projects" class="button">Projeleri İncele</a>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="content-box">
+            <h2>Hakkımızda</h2>
+            <p>Malzeme kalitesi, uygun fiyat, karşılıklı güven ve kaliteli himetimizden taviz vermedik ve veremeyeceğimiz en önemli prensiplerimizdir. Uzun yılların birikim ve tecrübesiyle bol çeşit, yeterli stok miktarlarıyla müşterilerimizin ihtiyaçlarını en kısa sürede, zaman kaybına yol açmadan karşılıyoruz. Sizlerden aldığımız güç ve cesaretle daha uzun yıllar sizlere kıvançla hizmet etmeye devam edeceğiz. Bu vesile ile işlerinizde başarılar diler, kıymetli siparişlerinizi bekleriz.</p>
+        </div>
+    </section>
+
+    <section class="section" id="why-us">
+        <div class="content-box">
+            <h2>Neden Biz?</h2>
+            <p>Yılların deneyimi ve güvenilirliğimizin eseri olan güçlü bağlarımız sayesinde onlarca üreticiyle işbirliği içerisinde bulunup, kaliteden ödün vermeden ürün tedarik ediyoruz.</p>
+        </div>
+    </section>
+<section class="section" id="projects">
+    <div class="content-box">
+        <h2>Projelerimiz</h2>
+        <div class="projects">
+            <img src="images/proje1.jpg" class="project-img" onclick="openImage(this.src)">
+            <img src="images/proje2.jpg" class="project-img" onclick="openImage(this.src)">
+            <img src="images/proje3.jpg" class="project-img" onclick="openImage(this.src)">
+            
+            <div class="video-item">
+                <video class="project-img" controls muted loop playsinline>
+                    <source src="images/projevideo4.mp4" type="video/mp4">
+                    Tarayıcınız video etiketini desteklemiyor.
+                </video>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="section" id="contact">
+        <div class="content-box contact-box">
+            <h2>İletişim</h2>
+            <p><strong>Telefon:</strong> 0 (533) 920 69 69</p>
+            <p><strong>Telefon:</strong> 0 (532) 164 89 56</p>
+            <p><strong>E-posta:</strong> info@sistem3k.com</p>
+            <p><strong>Adres:</strong> İstanbul / Türkiye</p>
+        </div>
+    </section>
+    <div id="modal" class="modal" onclick="closeModal()">
+        <img id="modal-img" src="">
+    </div>
+<footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2019 - 2026 Sistem3K | Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal" onclick="closeModal()">
+        <img id="modal-img" src="">
+    </div>
+<div class="fixed-socials">
+    <a href="https://wa.me/905339206969" class="whatsapp-btn" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+    <a href="https://instagram.com/sistem3k" class="instagram-btn" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+    </a>
+    </a>
+    <a href="https://www.youtube.com/@mehmetbaris34" class="youtube-btn" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="YouTube">
+    </a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
